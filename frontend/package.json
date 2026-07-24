@@ -1,14 +1,16 @@
-
 {
- "name":"panga-frontend",
- "version":"1.0.0",
- "scripts":{
-  "dev":"vite"
+ "name": "panga-frontend",
+ "version": "1.0.0",
+ "scripts": {
+  "dev": "vite"
  },
- "dependencies":{
-  "react":"latest",
-  "react-dom":"latest",
-  "axios":"latest",
-  "react-router-dom":"latest"
+ "dependencies": {
+  "axios": "latest",
+  "react": "latest",
+  "react-dom": "latest",
+  "react-router-dom": "latest"
+ },
+ "devDependencies": {
+  "vite": "^8.1.5"
  }
 }
